@@ -1,0 +1,22 @@
+<button type="button" class="theme-primary btn-solid btn-styled">
+  Click me
+</button>
+
+<button type="button" class="theme-primary btn-solid btn-styled">
+  <svg class="bi me-1" width="16" height="16" aria-hidden="true">
+    <use href="#arrow-left" />
+  </svg>
+  With left icon
+</button>
+
+<button type="button" class="theme-primary btn-solid btn-styled">With right icon
+  <svg class="bi ms-1" width="16" height="16" aria-hidden="true">
+    <use href="#arrow-right" />
+  </svg>
+</button>
+
+<button type="button" class="btn-icon theme-primary btn-solid btn-styled" aria-label="Icon only">
+  <svg class="bi" width="16" height="16" aria-hidden="true">
+    <use href="#plus-lg" />
+  </svg>
+</button>
