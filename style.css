@@ -1,7 +1,8 @@
-html, body{
+html, body.index {
+        height: 100%;
    
 }
-    body {
+    body.class index{
         margin: 0;
         padding: 0;
         background: #e5e5e5;
