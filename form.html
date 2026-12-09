@@ -1,231 +1,369 @@
+
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
-    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Quiz - Curiosidades</title>
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
           rel="stylesheet">
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Quiz de HTML e JavaScript</title>
 
+    <link rel="stylesheet" href="style.css">
 </head>
-<body>
-<div class="container">
-    <h1>Quiz - Curiosidades</h1>
 
-    <div class="questao">
-        <p>1 - Um homem tem 4 filhas, e cada filha tem um irmão. Quantos filhos ele tem ao todo?</p>
-        <div class="alternativa">
-            <input type="radio" name="q1" class="q1" value="a">
-            <span id="alter1a">a) 5 filhos</span>
-        </div>
-        <div class="alternativa">
-            <input type="radio" name="q1" class="q1" value="b">
-            <span id="alter1b">b) 8 filhos</span>
-        </div>
-        <div class="alternativa">
-            <input type="radio" name="q1" class="q1" value="c">
-            <span id="alter1c">c) 4 filhos</span>
+<body class="quiz-page">
+
+<main class="container quiz-container py-4">
+
+    <!-- Cabeçalho -->
+    <div class="text-center mb-4">
+        <span class="badge text-bg-primary rounded-pill px-3 py-2 mb-2">
+            DESAFIE SUA MENTE
+        </span>
+
+        <h1 class="fw-bold">Quiz - Curiosidades</h1>
+
+        <p class="text-secondary">
+            Responda às 11 questões e teste seu raciocínio!
+        </p>
+    </div>
+
+    <!-- QUESTÃO 1 -->
+    <div class="questao card shadow-sm border-0 mb-3">
+        <div class="card-body">
+            <p class="fw-semibold">
+                1 - Um homem tem 4 filhas, e cada filha tem um irmão. Quantos filhos ele tem ao todo?
+            </p>
+
+            <div class="alternativa form-check">
+                <input type="radio" id="q1a" name="q1" value="a" class="form-check-input">
+                <label for="q1a" class="form-check-label"><span id="alter1a">a) 5 filhos</span></label>
+            </div>
+
+            <div class="alternativa form-check">
+                <input type="radio" id="q1b" name="q1" value="b" class="form-check-input">
+                <label for="q1b" class="form-check-label"><span id="alter1b">b) 8 filhos</span></label>
+            </div>
+
+            <div class="alternativa form-check">
+                <input type="radio" id="q1c" name="q1" value="c" class="form-check-input">
+                <label for="q1c" class="form-check-label"><span id="alter1c">c) 4 filhos</span></label>
+            </div>
         </div>
     </div>
 
-    <div class="questao">
-        <p>2 - Qual número completa a sequência? 2, 6, 12, 20, 30, ___</p>
-        <div class="alternativa">
-            <input type="radio" name="q2" class="q2" value="a">
-            <span id="alter2a">a) 36</span>
-        </div>
-        <div class="alternativa">
-            <input type="radio" name="q2" class="q2" value="b">
-            <span id="alter2b">b) 42</span>
-        </div>
-        <div class="alternativa">
-            <input type="radio" name="q2" class="q2" value="c">
-            <span id="alter2c">c) 40</span>
+    <!-- QUESTÃO 2 -->
+    <div class="questao card shadow-sm border-0 mb-3">
+        <div class="card-body">
+            <p class="fw-semibold">
+                2 - Qual número completa a sequência? 2, 6, 12, 20, 30, ___
+            </p>
+
+            <div class="alternativa form-check">
+                <input type="radio" id="q2a" name="q2" value="a" class="form-check-input">
+                <label for="q2a" class="form-check-label"><span id="alter2a">a) 36</span></label>
+            </div>
+
+            <div class="alternativa form-check">
+                <input type="radio" id="q2b" name="q2" value="b" class="form-check-input">
+                <label for="q2b" class="form-check-label"><span id="alter2b">b) 42</span></label>
+            </div>
+
+            <div class="alternativa form-check">
+                <input type="radio" id="q2c" name="q2" value="c" class="form-check-input">
+                <label for="q2c" class="form-check-label"><span id="alter2c">c) 40</span></label>
+            </div>
         </div>
     </div>
 
-    <div class="questao">
-        <p>3 - Se todos os gatos são animais e alguns animais são pretos, podemos afirmar que:</p>
-        <div class="alternativa">
-            <input type="radio" name="q3" class="q3" value="a">
-            <span id="alter3a">a) Todos os gatos são pretos</span>
-        </div>
-        <div class="alternativa">
-            <input type="radio" name="q3" class="q3" value="b">
-            <span id="alter3b">b) Alguns gatos são pretos</span>
-        </div>
-        <div class="alternativa">
-            <input type="radio" name="q3" class="q3" value="c">
-            <span id="alter3c">c) Nenhum gato é preto</span>
+    <!-- QUESTÃO 3 -->
+    <div class="questao card shadow-sm border-0 mb-3">
+        <div class="card-body">
+            <p class="fw-semibold">
+                3 - Se todos os gatos são animais e alguns animais são pretos, podemos afirmar que:
+            </p>
+
+            <div class="alternativa form-check">
+                <input type="radio" id="q3a" name="q3" value="a" class="form-check-input">
+                <label for="q3a" class="form-check-label"><span id="alter3a">a) Todos os gatos são pretos</span></label>
+            </div>
+
+            <div class="alternativa form-check">
+                <input type="radio" id="q3b" name="q3" value="b" class="form-check-input">
+                <label for="q3b" class="form-check-label"><span id="alter3b">b) Alguns gatos são pretos</span></label>
+            </div>
+
+            <div class="alternativa form-check">
+                <input type="radio" id="q3c" name="q3" value="c" class="form-check-input">
+                <label for="q3c" class="form-check-label"><span id="alter3c">c) Não é possível afirmar se algum gato é preto</span></label>
+            </div>
         </div>
     </div>
 
-    <div class="questao">
-        <p>4 - Um produto custa R$ 200 e recebe um desconto de 25%. Qual é o preço final?</p>
-        <div class="alternativa">
-            <input type="radio" name="q4" class="q4" value="a">
-            <span id="alter4a">a) R$ 150</span>
-        </div>
-        <div class="alternativa">
-            <input type="radio" name="q4" class="q4" value="b">
-            <span id="alter4b">b) R$ 175</span>
-        </div>
-        <div class="alternativa">
-            <input type="radio" name="q4" class="q4" value="c">
-            <span id="alter4c">c) R$ 125</span>
+    <!-- QUESTÃO 4 -->
+    <div class="questao card shadow-sm border-0 mb-3">
+        <div class="card-body">
+            <p class="fw-semibold">
+                4 - Um produto custa R$ 200 e recebe um desconto de 25%. Qual é o preço final?
+            </p>
+
+            <div class="alternativa form-check">
+                <input type="radio" id="q4a" name="q4" value="a" class="form-check-input">
+                <label for="q4a" class="form-check-label"><span id="alter4a">a) R$ 150</span></label>
+            </div>
+
+            <div class="alternativa form-check">
+                <input type="radio" id="q4b" name="q4" value="b" class="form-check-input">
+                <label for="q4b" class="form-check-label"><span id="alter4b">b) R$ 175</span></label>
+            </div>
+
+            <div class="alternativa form-check">
+                <input type="radio" id="q4c" name="q4" value="c" class="form-check-input">
+                <label for="q4c" class="form-check-label"><span id="alter4c">c) R$ 125</span></label>
+            </div>
         </div>
     </div>
 
-    <div class="questao">
-        <p>5 - Você está em uma corrida e ultrapassa a pessoa que está em segundo lugar. Em qual posição você fica?</p>
-        <div class="alternativa">
-            <input type="radio" name="q5" class="q5" value="a">
-            <span id="alter5a">a) Primeiro lugar</span>
-        </div>
-        <div class="alternativa">
-            <input type="radio" name="q5" class="q5" value="b">
-            <span id="alter5b">b) Segundo lugar</span>
-        </div>
-        <div class="alternativa">
-            <input type="radio" name="q5" class="q5" value="c">
-            <span id="alter5c">c) Terceiro lugar</span>
+    <!-- QUESTÃO 5 -->
+    <div class="questao card shadow-sm border-0 mb-3">
+        <div class="card-body">
+            <p class="fw-semibold">
+                5 - Você está em uma corrida e ultrapassa a pessoa que está em segundo lugar. Em qual posição você fica?
+            </p>
+
+            <div class="alternativa form-check">
+                <input type="radio" id="q5a" name="q5" value="a" class="form-check-input">
+                <label for="q5a" class="form-check-label"><span id="alter5a">a) Primeiro lugar</span></label>
+            </div>
+
+            <div class="alternativa form-check">
+                <input type="radio" id="q5b" name="q5" value="b" class="form-check-input">
+                <label for="q5b" class="form-check-label"><span id="alter5b">b) Segundo lugar</span></label>
+            </div>
+
+            <div class="alternativa form-check">
+                <input type="radio" id="q5c" name="q5" value="c" class="form-check-input">
+                <label for="q5c" class="form-check-label"><span id="alter5c">c) Terceiro lugar</span></label>
+            </div>
         </div>
     </div>
 
-    <div class="questao">
-        <p>6. Um carro percorre 180 km em 2 horas. Mantendo a mesma velocidade média, quanto tempo levaria para percorrer 450 km?</p>
-        <div class="alternativa">
-            <input type="radio" name="q6" class="q6" value="a">
-            <span id="alter6a">a) 4 horas</span>
-        </div>
-        <div class="alternativa">
-            <input type="radio" name="q6" class="q6" value="b">
-            <span id="alter6b">b) 5 horas</span>
-        </div>
-        <div class="alternativa">
-            <input type="radio" name="q6" class="q6" value="c">
-            <span id="alter6c">c) 6 horas</span>
+    <!-- QUESTÃO 6 -->
+    <div class="questao card shadow-sm border-0 mb-3">
+        <div class="card-body">
+            <p class="fw-semibold">
+                6 - Um carro percorre 180 km em 2 horas. Mantendo a mesma velocidade média, quanto tempo levaria para percorrer 450 km?
+            </p>
+
+            <div class="alternativa form-check">
+                <input type="radio" id="q6a" name="q6" value="a" class="form-check-input">
+                <label for="q6a" class="form-check-label"><span id="alter6a">a) 4 horas</span></label>
+            </div>
+
+            <div class="alternativa form-check">
+                <input type="radio" id="q6b" name="q6" value="b" class="form-check-input">
+                <label for="q6b" class="form-check-label"><span id="alter6b">b) 5 horas</span></label>
+            </div>
+
+            <div class="alternativa form-check">
+                <input type="radio" id="q6c" name="q6" value="c" class="form-check-input">
+                <label for="q6c" class="form-check-label"><span id="alter6c">c) 6 horas</span></label>
+            </div>
         </div>
     </div>
 
-    <div class="questao">
-        <p>7 - Qual destes motores possui, originalmente, configuração de 4 cilindros em linha?</p>
-        <div class="alternativa">
-            <input type="radio" name="q7" class="q7" value="a">
-            <span id="alter7a">a) Motor Tracon</span>
-        </div>
-        <div class="alternativa">
-            <input type="radio" name="q7" class="q7" value="b">
-            <span id="alter7b">b) Motor AP 1.8</span>
-        </div>
-        <div class="alternativa">
-            <input type="radio" name="q7" class="q7" value="c">
-            <span id="alter7c">c) Motor N58</span>
+    <!-- QUESTÃO 7 -->
+    <div class="questao card shadow-sm border-0 mb-3">
+        <div class="card-body">
+            <p class="fw-semibold">
+                7 - Qual destes motores possui, originalmente, configuração de 4 cilindros em linha?
+            </p>
+
+            <div class="alternativa form-check">
+                <input type="radio" id="q7a" name="q7" value="a" class="form-check-input">
+                <label for="q7a" class="form-check-label"><span id="alter7a">a) Motor Tracon</span></label>
+            </div>
+
+            <div class="alternativa form-check">
+                <input type="radio" id="q7b" name="q7" value="b" class="form-check-input">
+                <label for="q7b" class="form-check-label"><span id="alter7b">b) Motor AP 1.8</span></label>
+            </div>
+
+            <div class="alternativa form-check">
+                <input type="radio" id="q7c" name="q7" value="c" class="form-check-input">
+                <label for="q7c" class="form-check-label"><span id="alter7c">c) Motor N58</span></label>
+            </div>
         </div>
     </div>
 
-    <div class="questao">
-        <p>8 - Se ontem foi dois dias antes de domingo, que dia será amanhã?</p>
-        <div class="alternativa">
-            <input type="radio" name="q8" class="q8" value="a">
-            <span id="alter8a">a) Sábado</span>
-        </div>
-        <div class="alternativa">
-            <input type="radio" name="q8" class="q8" value="b">
-            <span id="alter8b">b) Sexta-feira</span>
-        </div>
-        <div class="alternativa">
-            <input type="radio" name="q8" class="q8" value="c">
-            <span id="alter8c">c) Terça-feira</span>
+    <!-- QUESTÃO 8 -->
+    <div class="questao card shadow-sm border-0 mb-3">
+        <div class="card-body">
+            <p class="fw-semibold">
+                8 - Se ontem foi dois dias antes de domingo, que dia será amanhã?
+            </p>
+
+            <div class="alternativa form-check">
+                <input type="radio" id="q8a" name="q8" value="a" class="form-check-input">
+                <label for="q8a" class="form-check-label"><span id="alter8a">a) Sábado</span></label>
+            </div>
+
+            <div class="alternativa form-check">
+                <input type="radio" id="q8b" name="q8" value="b" class="form-check-input">
+                <label for="q8b" class="form-check-label"><span id="alter8b">b) Sexta-feira</span></label>
+            </div>
+
+            <div class="alternativa form-check">
+                <input type="radio" id="q8c" name="q8" value="c" class="form-check-input">
+                <label for="q8c" class="form-check-label"><span id="alter8c">c) Terça-feira</span></label>
+            </div>
         </div>
     </div>
 
-    <div class="questao">
-        <p>9 -Uma torneira enche um tanque em 6 horas. Duas torneiras iguais, trabalhando juntas, enchem o mesmo tanque em quanto tempo?</p>
-        <div class="alternativa">
-            <input type="radio" name="q9" class="q9" value="a">
-            <span id="alter9a">a) 3 horas</span>
-        </div>
-        <div class="alternativa">
-            <input type="radio" name="q9" class="q9" value="b">
-            <span id="alter9b">b) 2 horas</span>
-        </div>
-        <div class="alternativa">
-            <input type="radio" name="q9" class="q9" value="c">
-            <span id="alter9c">c) 2,5 horas</span>
+    <!-- QUESTÃO 9 -->
+    <div class="questao card shadow-sm border-0 mb-3">
+        <div class="card-body">
+            <p class="fw-semibold">
+                9 - Uma torneira enche um tanque em 6 horas. Duas torneiras iguais, trabalhando juntas, enchem o mesmo tanque em quanto tempo?
+            </p>
+
+            <div class="alternativa form-check">
+                <input type="radio" id="q9a" name="q9" value="a" class="form-check-input">
+                <label for="q9a" class="form-check-label"><span id="alter9a">a) 3 horas</span></label>
+            </div>
+
+            <div class="alternativa form-check">
+                <input type="radio" id="q9b" name="q9" value="b" class="form-check-input">
+                <label for="q9b" class="form-check-label"><span id="alter9b">b) 2 horas</span></label>
+            </div>
+
+            <div class="alternativa form-check">
+                <input type="radio" id="q9c" name="q9" value="c" class="form-check-input">
+                <label for="q9c" class="form-check-label"><span id="alter9c">c) 2,5 horas</span></label>
+            </div>
         </div>
     </div>
 
-    <div class="questao">
-        <p>10 - Você está em uma corrida e ultrapassa a pessoa que está em segundo lugar. Em qual posição você fica?</p>
-        <div class="alternativa">
-            <input type="radio" name="q10" class="q10" value="a">
-            <span id="alter10a">a) Primeiro lugar</span>
-        </div>
-        <div class="alternativa">
-            <input type="radio" name="q10" class="q10" value="b">
-            <span id="alter10b">b) Segundo lugar</span>
-        </div>
-        <div class="alternativa">
-            <input type="radio" name="q10" class="q10" value="c">
-            <span id="alter10c">c) Terceiro lugar</span>
+    <!-- QUESTÃO 10 -->
+    <div class="questao card shadow-sm border-0 mb-3">
+        <div class="card-body">
+            <p class="fw-semibold">
+                10 - Você está em uma corrida e ultrapassa a pessoa que está em segundo lugar. Em qual posição você fica?
+            </p>
+
+            <div class="alternativa form-check">
+                <input type="radio" id="q10a" name="q10" value="a" class="form-check-input">
+                <label for="q10a" class="form-check-label"><span id="alter10a">a) Primeiro lugar</span></label>
+            </div>
+
+            <div class="alternativa form-check">
+                <input type="radio" id="q10b" name="q10" value="b" class="form-check-input">
+                <label for="q10b" class="form-check-label"><span id="alter10b">b) Segundo lugar</span></label>
+            </div>
+
+            <div class="alternativa form-check">
+                <input type="radio" id="q10c" name="q10" value="c" class="form-check-input">
+                <label for="q10c" class="form-check-label"><span id="alter10c">c) Terceiro lugar</span></label>
+            </div>
         </div>
     </div>
 
-    <p>11 - VQual número completa a sequência? 1, 1, 2, 3, 5, 8, ___</p>
-        <div class="alternativa">
-            <input type="radio" name="q11" class="q11" value="a">
-            <span id="alter11a">a) 11</span>
-        </div>
-        <div class="alternativa">
-            <input type="radio" name="q11" class="q11" value="b">
-            <span id="alter11b">b) 13</span>
-        </div>
-        <div class="alternativa">
-            <input type="radio" name="q11" class="q11" value="c">
-            <span id="alter11c">c) 15</span>
+    <!-- QUESTÃO 11 -->
+    <div class="questao card shadow-sm border-0 mb-3">
+        <div class="card-body">
+            <p class="fw-semibold">
+                11 - Qual número completa a sequência? 1, 1, 2, 3, 5, 8, ___
+            </p>
+
+            <div class="alternativa form-check">
+                <input type="radio" id="q11a" name="q11" value="a" class="form-check-input">
+                <label for="q11a" class="form-check-label"><span id="alter11a">a) 11</span></label>
+            </div>
+
+            <div class="alternativa form-check">
+                <input type="radio" id="q11b" name="q11" value="b" class="form-check-input">
+                <label for="q11b" class="form-check-label"><span id="alter11b">b) 13</span></label>
+            </div>
+
+            <div class="alternativa form-check">
+                <input type="radio" id="q11c" name="q11" value="c" class="form-check-input">
+                <label for="q11c" class="form-check-label"><span id="alter11c">c) 15</span></label>
+            </div>
         </div>
     </div>
 
-    <button onclick="CorrigirQuiz()">Corrigir Quiz</button>
-    <p id="resultado"></p>
+    <!-- BOTÃO DE CORREÇÃO -->
+    <div class="text-center mt-4 mb-4">
+        <button type="button"
+                class="btn btn-primary btn-lg px-5 rounded-pill shadow-sm"
+                onclick="CorrigirQuiz()">
+            Corrigir Quiz
+        </button>
+    </div>
+
+    <p id="resultado" class="text-center fw-bold"></p>
+
+</main>
+
+
+<!-- MODAL DO RESULTADO -->
+<div class="modal fade" id="modalResultado" tabindex="-1"
+     aria-labelledby="tituloResultado" aria-hidden="true">
+
+    <div class="modal-dialog modal-dialog-centered">
+
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title" id="tituloResultado">
+                    Resultado do Quiz
+                </h5>
+
+                <button type="button" class="btn-close"
+                        data-bs-dismiss="modal"
+                        aria-label="Fechar">
+                </button>
+            </div>
+
+            <div class="modal-body text-center">
+
+                <img id="imagemResultado"
+                     src="imagens/resultado-medio.jpg"
+                     alt="Imagem do resultado"
+                     class="img-fluid rounded mb-3"
+                     style="max-height: 250px;">
+
+                <h3 id="mensagemResultado"></h3>
+
+                <p id="textoResultado" class="mb-2"></p>
+
+                <h4 id="qiResultado" class="text-primary"></h4>
+
+                <p id="classificacaoResultado" class="text-muted"></p>
+
+                <small class="text-muted">
+                    O QI exibido é apenas uma estimativa fictícia
+                    para entretenimento.
+                </small>
+
+            </div>
+
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary"
+                        data-bs-dismiss="modal">
+                    Fechar
+                </button>
+            </div>
+
+        </div>
+    </div>
 </div>
 
-<script>
-function CorrigirQuiz() {
-    const gabarito = { q1: "c", q2: "b", q3: "c", q4: "a", q5: "b", q6: "c", q7: "b", q8: "b", q9: "b", q10: "b", q11: "b" };
-    let acertos = 0;
-    let erros = 0;
+<!-- Bootstrap primeiro, script do quiz depois -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
 
-    for (let i = 1; i <= 11; i++) {
-        const nome = "q" + i;
-
-        // limpa marcações anteriores
-        ["a", "b", "c"].forEach(letra => {
-            document.getElementById("alter" + i + letra).className = "";
-        });
-
-        const marcada = document.querySelector('input[name="' + nome + '"]:checked');
-        const correta = gabarito[nome];
-
-        // destaca a alternativa correta
-        document.getElementById("alter" + i + correta).className = "correta";
-
-        if (marcada && marcada.value === correta) {
-            acertos++;
-        } else {
-            erros++;
-            if (marcada) {
-                document.getElementById("alter" + i + marcada.value).className = "errada";
-            }
-        }
-    }
-
-    document.getElementById("resultado").textContent =
-        "Resultado: " + acertos + " acertos e " + erros + " erros.";
-}
-</script>
 </body>
 </html>
