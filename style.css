@@ -4,7 +4,7 @@ html, body.index {
 }
     .bodyindex{
       
-        overflow: hidden;
+        overflow: scroll;
     }
     .container {
         max-width: 400px;
@@ -39,7 +39,7 @@ html, body.index {
         height: 11px;
     }
     .alternativa span {
-        font-size: 10px;
+        font-size: 16px;
         padding: 1px 2px;
     }
     .alternativa span.errada {

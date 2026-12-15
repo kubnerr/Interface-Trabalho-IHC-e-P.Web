@@ -34,9 +34,9 @@ function CorrigirQuiz() {
         q5: "b",
         q6: "b",
         q7: "b",
-        q8: "a",
+        q8: "b",
         q9: "a",
-        q10: "b",
+        q10: "c",
         q11: "b"
     };
 
