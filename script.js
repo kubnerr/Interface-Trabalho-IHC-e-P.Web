@@ -1,28 +1,25 @@
-function carregarNavbar(){
-    fetch ("navbar.html")
-    .then(resposta => resposta.text())
-    .then(html => {
-        document.getElementById("navbar").innerHTML = html;
-    })
-    .catch(erro => {
-        console.error("Erro ao carrear a navbar:", erro);
-    });
-}
+// Carrega a navbar compartilhada em todas as páginas.
+document.addEventListener("DOMContentLoaded", function () {
+    const elementoNavbar = document.getElementById("navbar");
 
-carregarNavbar();
-
-function carregarCarousel(){
-    fetch ("carousel.html")
-    .then(resposta => resposta.text())
-    .then(html => {
-        document.getElementById("carousel").innerHTML = html;
-    })
-    .catch(erro => {
-        console.error("Erro ao carrear o carrosel:", erro);
-    });
-}
-
-carregarCarousel();
+    if (elementoNavbar) {
+        fetch("navbar.html")
+            .then(resposta => {
+                if (!resposta.ok) {
+                    throw new Error("Não foi possível carregar navbar.html");
+                }
+                return resposta.text();
+            })
+            .then(html => {
+                elementoNavbar.innerHTML = html;
+            })
+            .catch(erro => {
+                console.error("Erro ao carregar a navbar:", erro);
+                elementoNavbar.innerHTML =
+                    '<div class="alert alert-warning m-3">Não foi possível carregar o menu. Abra o projeto pelo servidor local (localhost).</div>';
+            });
+    }
+});
 
 function CorrigirQuiz() {
 
